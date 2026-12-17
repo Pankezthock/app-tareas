@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mis tareas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <h1>Mis tareas</h1>
+
+    <!-- FORMULARIO: aquí el usuario escribe una tarea nueva.
+         Usar <form> permite agregar la tarea con el botón o con la tecla Enter. -->
+    <form id="formulario" class="formulario">
+      <!-- El label describe el campo. Es importante para lectores de pantalla -->
+      <label for="entrada" class="oculto">Nueva tarea</label>
+      <input
+        id="entrada"
+        type="text"
+        placeholder="Escribe una tarea y pulsa Enter"
+        autocomplete="off"
+        required
+      >
+      <button type="submit">Agregar tarea</button>
+    </form>
+
+    <!-- CONTADOR: JavaScript escribirá aquí cuántas tareas faltan.
+         aria-live hace que los lectores de pantalla anuncien los cambios -->
+    <p id="contador" class="contador" aria-live="polite"></p>
+
+    <!-- LISTA: JavaScript irá agregando aquí cada tarea como un <li> -->
+    <ul id="lista" class="lista-tareas"></ul>
+  </main>
+
+  <!-- El script va al final para que el HTML ya exista cuando se ejecute.
+       Conecta este HTML con tu archivo de JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
