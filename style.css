@@ -1,6 +1,6 @@
 /* ===== COLORES (los mismos de tu página personal) ===== */
 :root {
-  --fondo: #699ff5;
+  --fondo: #A82020;
   --superficie: #ffffff;
   --tinta: #1b2733;
   --suave: #55636f;
@@ -11,7 +11,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --fondo: #699ff5;
+    --fondo: #A82020;
     --superficie: #1c2732;
     --tinta: #e8eef3;
     --suave: #9fb0bd;
